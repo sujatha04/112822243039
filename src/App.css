@@ -1,0 +1,24 @@
+:root{
+  --container: 1100px;
+  --accent: #0b5fff;
+  --muted: #666;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;padding:0;color:#222;background:#fafafa}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+.header{background:#fff;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+.logo{margin:0;font-size:1.1rem}
+.nav{list-style:none;padding:0;margin:0;display:flex;gap:1rem}
+.nav a{text-decoration:none;color:var(--muted)}
+.main{min-height:70vh;padding:1.5rem 0}
+.footer{background:#fff;border-top:1px solid #eee;padding:0.75rem;text-align:center;color:var(--muted)}
+.page h2{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.04);border:1px solid #f0f0f0}
+.button{display:inline-block;padding:0.4rem 0.6rem;border-radius:6px;text-decoration:none;background:var(--accent);color:#fff;margin-top:0.5rem}
+.error{background:#fff7f7;border:1px solid #ffd6d6;padding:0.75rem;border-radius:6px}
+.spinner{display:inline-block;padding:8px 16px;border-radius:999px;border:2px solid #eee}
+@media (max-width:600px){
+  .header-inner{flex-direction:column;gap:0.5rem;align-items:flex-start}
+}
